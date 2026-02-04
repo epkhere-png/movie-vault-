@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Movie Vault</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🎬 Movie Vault</h1>
+
+  <!-- SEARCH -->
+  <input type="text" id="searchInput" placeholder="Search movie..." />
+  <button onclick="searchMovie()">Search</button>
+
+  <hr>
+
+  <!-- SEARCH RESULTS -->
+  <h2>🔍 Search Results</h2>
+  <div id="results"></div>
+
+  <hr>
+
+  <!-- PERSONAL LISTS -->
+  <h2>✅ Watched</h2>
+  <ul id="watchedList"></ul>
+
+  <h2>⏳ To Watch</h2>
+  <ul id="toWatchList"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>

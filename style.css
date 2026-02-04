@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+  padding: 20px;
+}
+
+input, button {
+  padding: 8px;
+  margin: 5px;
+}
+
+.movie {
+  display: flex;
+  gap: 15px;
+  background: #1c1c1c;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+img {
+  width: 80px;
+}
+
+a {
+  color: #4da6ff;
+  text-decoration: none;
+}
